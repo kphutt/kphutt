@@ -8,6 +8,7 @@ I build identity and security infrastructure.
 
 | Project | What it does | Built with | Phase |
 |---------|-------------|------------|-------|
+| [purnell-maneuver] | A lab that tests access controls for AI agents: a gate checks each call against a signed per-run token, and the lab measures what agents do and report when a control refuses them | Python · Rust | Early |
 | [explorables] | Interactive explainers you can play with, starting with a backup-power storm test | HTML · JavaScript | [Live][explainables-site] |
 | [gdmutant] | Mutation testing for GDScript and Godot: find the bugs your green tests would miss | Python | [Published][gdmutant-pypi] |
 | [identity-lab] | Learn the modern identity stack by breaking it — 9 interactive CLI simulations for OAuth2, OIDC, WebAuthn, DPoP, SCIM, CAEP | Node.js | Complete |
@@ -27,6 +28,7 @@ All repos follow the same documentation lifecycle: `ROADMAP.md` for priorities, 
 [interview-prep]: https://github.com/kphutt/interview-prep
 [text-adventure-v2]: https://github.com/kphutt/text-adventure-v2
 [dotfiles]: https://github.com/kphutt/dotfiles
+[purnell-maneuver]: https://github.com/kphutt/purnell-maneuver
 [explorables]: https://github.com/kphutt/explorables
 [explainables-site]: https://explainables.kphutt.com/
 [gdmutant]: https://github.com/kphutt/gdmutant
