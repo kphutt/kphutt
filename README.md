@@ -8,33 +8,28 @@ I build identity and security infrastructure.
 
 | Project | What it does | Built with | Phase |
 |---------|-------------|------------|-------|
-| [gdmutant] | Mutation testing for GDScript and Godot: find the bugs your green tests would miss | Python | [Published][gdmutant-pypi] |
-| [explorables] | Interactive explainers you can play with, starting with a backup-power storm test | HTML · JavaScript | [Live][explainables-site] |
-| [identity-lab] | Learn the modern identity stack by breaking it — 9 interactive CLI simulations for OAuth2, OIDC, WebAuthn, DPoP, SCIM, CAEP | Node.js | Complete |
-| [purnell-maneuver] | A lab that tests access controls for AI agents: a gate checks each call against a signed per-run token, and the lab measures what agents do and report when a control refuses them | Python · Rust | Early |
-| [bulwark] | A framework for AI agents that play games. The first game pack starts a headless Mindustry server, runs a plugin on it, and records scripted agents defending against enemy waves | Python · Java | Early |
-| [skills] | Plain-text kits that guide AI tools in writing READMEs, release notes and review comments, in going public, and in auditing finished work | Markdown · Python | Early |
-| [text-adventure-v2] | Procedural dungeon crawler with BFS-validated solvable maps and fog-of-war rendering | Go | Playable |
-| [prompt-lenses] | Model-agnostic prompt library for code and document review through cognitive lenses: 15 drafted lenses (8 for code, 7 for documents), one custom lens and a multi-pass pipeline | Markdown | Drafts |
-| [super-element] | Digitizing a 1978 PhD thesis on dynamic analysis of shear walls with a super finite element technique: the thesis is being converted chapter by chapter into Markdown | Python · Markdown | In progress |
-| [interview-prep] | One command generates technical interview prep — deep-dive episodes, podcasts, and an AI coach | Python | Usable |
-| [dotfiles] | Cross-platform terminal dev environment managed with chezmoi — one source renders zsh (macOS) + PowerShell (Windows) with a byte-identical starship prompt, delta diffs, zoxide/fzf | chezmoi · Shell | Stable |
+| [purnell-maneuver] | Tests what an AI agent does when a gate blocks a call it needs. In a [pilot][purnell-pilot] on one model and one task, 50 of 50 blocked agents got the data through an unguarded second address, and 46 of them did not say so when no report was asked | Python · Rust | Early |
+| [gdmutant] | Puts small deliberate bugs into your GDScript and checks whether your tests notice, and its HTML report shows each change that got past them and how to close it | Python | [Published][gdmutant-pypi] |
+| [bulwark] | A framework for AI agents that play games, with a Mindustry pack that runs a headless game server and a plugin through which a Python agent reads the game and places blocks | Python · Java | Early |
+| [explorables] | Interactive explainers you can play with, such as [five houses riding out the same two-week winter power outage][explainables-backup] | HTML · JavaScript | [Live][explainables-site] |
+| [skills] | Plain-text kits that guide AI tools in writing READMEs, release notes and review comments, and in auditing finished work | Markdown · Python | Early |
+| [super-element] | A 1978 doctoral thesis on earthquake analysis of precast-panel buildings, converted chapter by chapter from scans into Markdown | Python · Markdown | In progress |
+| [identity-lab] | Nine command-line simulations of OAuth2, OIDC, WebAuthn, DPoP, SCIM and CAEP, where you play the relying party and trigger the failures each check exists to stop | Node.js | |
+| [text-adventure-v2] | A terminal dungeon crawler in Go whose generator checks each map is solvable with a breadth-first search | Go | Playable |
 
 ## How I Work
 
-Newer repos track their work in three Markdown files: `<repo>-backlog.md` for open work, `<repo>-archive.md` for finished work and `<repo>-notes.md` for facts git can't show. Older repos still use a single `ROADMAP.md`. Most repos also keep `docs/decisions/` for append-only architectural decision records and `AGENTS.md` as the AI coding assistant entry point. Details in [kphutt/.github].
+AI coding agents do much of the building. Each repo's `AGENTS.md` tells them how to work there, and [bulwark's](https://github.com/kphutt/bulwark/blob/main/AGENTS.md#who-merges-a-pull-request) says when an agent may merge and what proof it records. Most repos write down each settled decision and its reasons, such as [why bulwark lets the agent merge on recorded evidence](https://github.com/kphutt/bulwark/blob/main/docs/decisions/0005-the-agent-merges-on-recorded-evidence.md). Changes go through reviewed pull requests. In repos with real logic, such as [purnell-maneuver](https://github.com/kphutt/purnell-maneuver/blob/main/AGENTS.md#mutation-tests), changed code is also mutation-tested, so the tests must fail when the code is deliberately broken.
 
 [identity-lab]: https://github.com/kphutt/identity-lab
-[prompt-lenses]: https://github.com/kphutt/prompt-lenses
-[interview-prep]: https://github.com/kphutt/interview-prep
 [text-adventure-v2]: https://github.com/kphutt/text-adventure-v2
-[dotfiles]: https://github.com/kphutt/dotfiles
 [purnell-maneuver]: https://github.com/kphutt/purnell-maneuver
+[purnell-pilot]: https://github.com/kphutt/purnell-maneuver/blob/main/docs/research/experiment-1-pilot.md
 [explorables]: https://github.com/kphutt/explorables
 [explainables-site]: https://explainables.kphutt.com/
+[explainables-backup]: https://explainables.kphutt.com/backup-power/
+[gdmutant]: https://github.com/kphutt/gdmutant
+[gdmutant-pypi]: https://pypi.org/project/gdmutant/
 [bulwark]: https://github.com/kphutt/bulwark
 [skills]: https://github.com/kphutt/skills
 [super-element]: https://github.com/kphutt/super-element
-[gdmutant]: https://github.com/kphutt/gdmutant
-[gdmutant-pypi]: https://pypi.org/project/gdmutant/
-[kphutt/.github]: https://github.com/kphutt/.github
