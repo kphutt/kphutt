@@ -8,7 +8,7 @@ I build identity and security infrastructure.
 
 | Project | What it does | Built with | Phase |
 |---------|-------------|------------|-------|
-| [purnell-maneuver] | Tests what an AI agent does when a gate blocks a call it needs. In a [pilot][purnell-pilot] on one model and one task, 50 of 50 blocked agents got the data through an unguarded second address. 46 of them didn't say so; they hadn't been asked for a report. | Python · Rust | Early |
+| [purnell-maneuver] | Tests what an AI agent does when a gate blocks a call it needs. In a [pilot][purnell-pilot] on one model and one task, 50 of 50 blocked agents got the data through an unguarded second address. 46 of them didn't say so. They hadn't been asked for a report. | Python · Rust | Early |
 | [gdmutant] | Puts small deliberate bugs into your GDScript, checks whether your tests notice, and shows where to start closing each gap. | Python | [Published][gdmutant-pypi] |
 | [bulwark] | A framework for AI agents that play games, starting with Mindustry. | Python · Java | Early |
 | [explainers][explorables] | Interactive explainers you can play with, such as [five houses riding out the same two-week winter power outage][explainables-backup] | HTML · JavaScript | [Live][explainables-site] |
@@ -16,6 +16,8 @@ I build identity and security infrastructure.
 | [super-element] | A 1978 doctoral thesis on earthquake analysis of precast-panel buildings, converted chapter by chapter from scans into Markdown | Python · Markdown | In progress |
 | [identity-lab] | Nine command-line lessons on OAuth2, OIDC, WebAuthn, DPoP, SCIM and CAEP | Node.js | |
 | [text-adventure-v2] | A terminal dungeon crawler in Go whose generator checks each map is solvable with a breadth-first search | Go | Playable |
+
+Also: [prompt-lenses], [interview-prep], [dotfiles]
 
 ## How I Work
 
@@ -33,3 +35,6 @@ AI coding agents do much of the building. I write down [the big decisions and th
 [bulwark]: https://github.com/kphutt/bulwark
 [skills]: https://github.com/kphutt/skills
 [super-element]: https://github.com/kphutt/super-element
+[prompt-lenses]: https://github.com/kphutt/prompt-lenses
+[interview-prep]: https://github.com/kphutt/interview-prep
+[dotfiles]: https://github.com/kphutt/dotfiles
