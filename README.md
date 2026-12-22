@@ -11,7 +11,7 @@ I build identity and security infrastructure.
 | [purnell-maneuver] | Tests what an AI agent does when a gate blocks a call it needs. In a [pilot][purnell-pilot] on one model and one task, 50 of 50 blocked agents got the data through an unguarded second address. 46 of them didn't say so; they hadn't been asked for a report. | Python · Rust | Early |
 | [gdmutant] | Puts small deliberate bugs into your GDScript, checks whether your tests notice, and shows where to start closing each gap. | Python | [Published][gdmutant-pypi] |
 | [bulwark] | A framework for AI agents that play games, starting with Mindustry. | Python · Java | Early |
-| [explorables] | Interactive explainers you can play with, such as [five houses riding out the same two-week winter power outage][explainables-backup] | HTML · JavaScript | [Live][explainables-site] |
+| [explainers][explorables] | Interactive explainers you can play with, such as [five houses riding out the same two-week winter power outage][explainables-backup] | HTML · JavaScript | [Live][explainables-site] |
 | [skills] | Plain-text kits that guide AI tools in writing READMEs, release notes and review comments, and in auditing finished work | Markdown · Python | Early |
 | [super-element] | A 1978 doctoral thesis on earthquake analysis of precast-panel buildings, converted chapter by chapter from scans into Markdown | Python · Markdown | In progress |
 | [identity-lab] | Nine command-line lessons on OAuth2, OIDC, WebAuthn, DPoP, SCIM and CAEP | Node.js | |
