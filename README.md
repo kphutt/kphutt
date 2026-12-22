@@ -17,7 +17,7 @@ I build identity and security infrastructure.
 | [identity-lab] | Nine command-line lessons on OAuth2, OIDC, WebAuthn, DPoP, SCIM and CAEP | Node.js | Early |
 | [text-adventure-v2] | A terminal dungeon crawler in Go whose generator checks each map is solvable with a breadth-first search | Go | Playable |
 
-Also: [prompt-lenses], [interview-prep], [dotfiles]
+Also: [prompt-lenses], [dotfiles]
 
 ## How I Work
 
@@ -36,5 +36,4 @@ AI coding agents do much of the building. I write down [the big decisions and th
 [skills]: https://github.com/kphutt/skills
 [super-element]: https://github.com/kphutt/super-element
 [prompt-lenses]: https://github.com/kphutt/prompt-lenses
-[interview-prep]: https://github.com/kphutt/interview-prep
 [dotfiles]: https://github.com/kphutt/dotfiles
