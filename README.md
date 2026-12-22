@@ -8,29 +8,32 @@ I build identity and security infrastructure.
 
 | Project | What it does | Built with | Phase |
 |---------|-------------|------------|-------|
-| [purnell-maneuver] | A lab that tests access controls for AI agents: a gate checks each call against a signed per-run token, and the lab measures what agents do and report when a control refuses them | Python · Rust | Early |
-| [explorables] | Interactive explainers you can play with, starting with a backup-power storm test | HTML · JavaScript | [Live][explainables-site] |
-| [gdmutant] | Mutation testing for GDScript and Godot: find the bugs your green tests would miss | Python | [Published][gdmutant-pypi] |
-| [identity-lab] | Learn the modern identity stack by breaking it — 9 interactive CLI simulations for OAuth2, OIDC, WebAuthn, DPoP, SCIM, CAEP | Node.js | Complete |
-| [inbox-shepherd] | Gmail triage pipeline — header screening, static rules, then LLM classification with logged decisions | Apps Script | Early |
-| [prompt-lenses] | Model-agnostic prompt library for code and document review through cognitive lenses | Markdown | Early |
-| [text-adventure-v2] | Procedural dungeon crawler with BFS-validated solvable maps and fog-of-war rendering | Go | Playable |
-| [interview-prep] | One command generates technical interview prep — deep-dive episodes, podcasts, and an AI coach | Python | In development |
-| [dotfiles] | Cross-platform terminal dev environment managed with chezmoi — one source renders zsh (macOS) + PowerShell (Windows) with a byte-identical starship prompt, delta diffs, zoxide/fzf | chezmoi · Shell | Stable |
+| [purnell-maneuver] | Tests what an AI agent does when a gate blocks a call it needs. In a [pilot][purnell-pilot] on one model and one task, 50 blocked agents had been told of a second, unguarded address. All 50 used it, and 46 didn't mention it, though nobody had asked for a report. | Python · Rust | Early |
+| [gdmutant] | Puts small deliberate bugs into your GDScript, checks whether your tests notice, and shows where to start closing each gap. | Python | [Published][gdmutant-pypi] |
+| [bulwark] | A framework for AI agents that play games, starting with Mindustry. | Python · Java | Early |
+| [explainers] | Interactive explainers you can play with, such as [five houses riding out the same two-week winter power outage][explainers-backup] | HTML · JavaScript | [Live][explainers-site] |
+| [skills] | Plain-text kits that guide AI tools in writing READMEs, release notes and review comments, and in auditing finished work | Markdown · Python | Early |
+| [super-element] | A 1978 doctoral thesis on earthquake analysis of precast-panel buildings, converted chapter by chapter from scans into Markdown | Python · Markdown | In progress |
+| [identity-lab] | Nine command-line lessons on OAuth2, OIDC, WebAuthn, DPoP, SCIM and CAEP | Node.js | Early |
+| [text-adventure-v2] | A terminal dungeon crawler in Go whose generator checks each map is solvable with a breadth-first search | Go | Playable |
+
+Also: [prompt-lenses], [dotfiles]
 
 ## How I Work
 
-All repos follow the same documentation lifecycle: `ROADMAP.md` for priorities, `docs/decisions/` for append-only architectural decision records, and `AGENTS.md` as the AI coding assistant entry point. Details in [kphutt/.github].
+AI coding agents do much of the building. I write down [the big decisions and the reasons for them](https://github.com/kphutt/bulwark/tree/main/docs/decisions). In several of these projects, tests are checked by [breaking the code on purpose](https://github.com/kphutt/purnell-maneuver/blob/main/AGENTS.md#mutation-tests) to see if they notice.
 
 [identity-lab]: https://github.com/kphutt/identity-lab
-[inbox-shepherd]: https://github.com/kphutt/inbox-shepherd
-[prompt-lenses]: https://github.com/kphutt/prompt-lenses
-[interview-prep]: https://github.com/kphutt/interview-prep
 [text-adventure-v2]: https://github.com/kphutt/text-adventure-v2
-[dotfiles]: https://github.com/kphutt/dotfiles
 [purnell-maneuver]: https://github.com/kphutt/purnell-maneuver
-[explorables]: https://github.com/kphutt/explorables
-[explainables-site]: https://explainables.kphutt.com/
+[purnell-pilot]: https://github.com/kphutt/purnell-maneuver/blob/main/docs/research/experiment-1-pilot.md
+[explainers]: https://github.com/kphutt/explainers
+[explainers-site]: https://explainers.kphutt.com/
+[explainers-backup]: https://explainers.kphutt.com/backup-power/
 [gdmutant]: https://github.com/kphutt/gdmutant
 [gdmutant-pypi]: https://pypi.org/project/gdmutant/
-[kphutt/.github]: https://github.com/kphutt/.github
+[bulwark]: https://github.com/kphutt/bulwark
+[skills]: https://github.com/kphutt/skills
+[super-element]: https://github.com/kphutt/super-element
+[prompt-lenses]: https://github.com/kphutt/prompt-lenses
+[dotfiles]: https://github.com/kphutt/dotfiles
