@@ -3,11 +3,10 @@
 #
 #     pre-commit install --hook-type pre-commit --hook-type pre-push
 #
-# Baseline shared by every repo in this fleet: a PINNED secret scan. `language: golang` means
-# pre-commit builds the gitleaks binary into its own environment -- no local install, no "whatever
-# version is on PATH", and `rev:` pins it so two machines can't silently run different rules.
-#
-# Where checks run, and why this repo has these: ai-toolkit/docs/where-checks-run.md
+# These checks run on your machine before a commit and a push. The first is a PINNED secret
+# scan. `language: golang` means pre-commit builds the gitleaks binary into its own environment
+# -- no local install, no "whatever version is on PATH", and `rev:` pins it so two machines can't
+# silently run different rules.
 
 # This repo has no test or lint suite to mirror, so the secret scan is the whole local gate --
 # which is also all the previous shared hook provided. Add hooks here if the repo gains a suite.
